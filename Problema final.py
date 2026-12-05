@@ -1,4 +1,3 @@
-# Fase 5 - Evaluación Final POA
 # Problema 5: Horas trabajadas por semana
 
 # Matriz: [Nombre, Lunes, Martes, Miércoles, Jueves, Viernes]
